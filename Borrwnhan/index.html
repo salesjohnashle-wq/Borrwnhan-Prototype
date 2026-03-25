@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Borrwnihan - Farm Equipment Sharing</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>🌾 BORRWNihan</h1>
+  <p>Farm Equipment Sharing System</p>
+</header>
+
+<!-- LOGIN / SIGNUP -->
+<section id="auth">
+  <h2>Login</h2>
+  <input type="text" id="loginUser" placeholder="Username">
+  <input type="password" id="loginPass" placeholder="Password">
+  <button onclick="login()">Login</button>
+
+  <h2>Sign Up</h2>
+  <input type="text" id="signupUser" placeholder="Username">
+  <input type="password" id="signupPass" placeholder="Password">
+  <input type="text" placeholder="Mobile Number">
+  <button onclick="signup()">Sign Up</button>
+</section>
+
+<!-- DASHBOARD -->
+<section id="dashboard" class="hidden">
+  <h2>Dashboard</h2>
+  <button onclick="showSection('borrow')">Borrow Item</button>
+  <button onclick="showSection('list')">List Item</button>
+  <button onclick="showSection('manage')">Manage Items</button>
+  <button onclick="showSection('requests')">Requests</button>
+  <button onclick="logout()">Logout</button>
+</section>
+
+<!-- BORROW SECTION -->
+<section id="borrow" class="hidden">
+  <h3>Available Equipment</h3>
+  <div id="items"></div>
+</section>
+
+<!-- LIST ITEM -->
+<section id="list" class="hidden">
+  <h3>List an Item</h3>
+  <input id="itemName" placeholder="Item Name">
+  <input id="itemDesc" placeholder="Description">
+  <input id="itemPrice" placeholder="Rent Price">
+  <input id="itemLocation" placeholder="Location">
+  <button onclick="addItem()">Upload Item</button>
+</section>
+
+<!-- MANAGE ITEMS -->
+<section id="manage" class="hidden">
+  <h3>Manage Your Items</h3>
+  <div id="myItems"></div>
+</section>
+
+<!-- REQUESTS -->
+<section id="requests" class="hidden">
+  <h3>Borrow Requests</h3>
+  <div id="requestList"></div>
+</section>
+
+<!-- PAYMENT -->
+<section id="payment" class="hidden">
+  <h3>Payment</h3>
+  <select id="paymentMethod">
+    <option>GCash</option>
+    <option>PayMaya</option>
+  </select>
+  <input placeholder="Enter Number">
+  <button onclick="pay()">Pay</button>
+</section>
+
+<!-- RECEIPT -->
+<section id="receipt" class="hidden">
+  <h3>✅ Payment Successful</h3>
+  <p>Thank you for supporting local farmers!</p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+body {
+  font-family: Arial;
+  background: #f4f8f2;
+  text-align: center;
+}
+
+header {
+  background: #2e7d32;
+  color: white;
+  padding: 15px;
+}
+
+h1 {
+  margin: 0;
+}
+
+section {
+  margin: 20px;
+  padding: 15px;
+  background: white;
+  border-radius: 10px;
+}
+
+input, button, select {
+  margin: 5px;
+  padding: 8px;
+}
+
+button {
+  background: #4caf50;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #388e3c;
+}
+
+.hidden {
+  display: none;
+}
